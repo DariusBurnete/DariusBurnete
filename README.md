@@ -16,10 +16,10 @@
 
 ## ⌁ about
 
-&gt; focused on: `studying game development & backend technologies`  
-&gt; currently working on: `bachelor's degree thesis`  
-&gt; learning: `C#, C++, Unity, Nodejs, Typescript, Linux`  
-&gt; interested in: `backend systems, web, game dev`
+&gt; focused on: `backend and qa`  
+&gt; currently working on: `personal projects`  
+&gt; learning: `Nodejs, Typescript, React`  
+&gt; interested in: `backend systems, web, game dev, qa`
 
 ---
 
