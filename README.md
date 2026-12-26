@@ -2,18 +2,6 @@
   ⌁ Hi, I'm Darius
 </h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=%24+status;%3E+building+personal+projects;%24+focus;%3E+exploring+ideas+%7C+%20+trying+to+do+better" alt="Typing SVG" />
-</p>
-
-<p align="center">
-    <img src="https://img.shields.io/badge/CS%20STUDENT-1e2b45?style=for-the-badge&logo=shikimori&logoColor=white" />
-    <img src="https://img.shields.io/badge/BACKEND%20ENJOYER-233757?style=for-the-badge&logo=ruby-on-rails&logoColor=white" />
-    <img src="https://img.shields.io/badge/PROJECT%20BUILDER-224e8f?style=for-the-badge&logo=github&logoColor=white" />
-</p>
-
----
-
 ## ⌁ about
 
 &gt; focused on: `backend and qa`  
